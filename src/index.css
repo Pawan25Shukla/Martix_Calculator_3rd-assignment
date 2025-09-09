@@ -1,0 +1,159 @@
+:root {
+  font-family: system-ui, Avenir, Helvetica, Arial, sans-serif;
+  line-height: 1.5;
+  font-weight: 400;
+
+  color-scheme: light dark;
+  color: rgba(255, 255, 255, 0.87);
+  background-color: #242424;
+
+  font-synthesis: none;
+  text-rendering: optimizeLegibility;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+@media (prefers-color-scheme: light) {
+  :root {
+    color: #213547;
+    background-color: #ffffff;
+  }
+
+  a:hover {
+    color: #747bff;
+  }
+
+  button {
+    background-color: #f9f9f9;
+  }
+}
+
+
+/* our style part start here:-> */
+
+
+* {
+  margin: 0px;
+  padding: 0px;
+  list-style: none;
+  text-decoration: none;
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+  scroll-behavior: smooth;
+}
+
+.martix_parent {
+  height:1000px;
+  width: 100%;
+  /* border: solid red; */
+  background-color: black;
+  padding: 100px;
+}
+
+.martix_child
+{
+  height: auto;
+  width: 60%;
+  /* border: solid red; */
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: relative;
+  left: calc((100% - 60%)/2);
+}
+.table_parent {
+  height: 200px;
+  width: 40%;
+  border: solid white;
+  padding: 15px;
+  border-radius: 15px;
+}
+
+.table_data {
+  height: 20px;
+  width: 30%;
+  border: solid white;
+  background-color: white;
+  text-align: center;
+  font-size: 25px;
+  font-family: serif;
+  font-style: normal;
+}
+
+.input_area {
+  height: 50px;
+  width: 100%;
+  font-size: 30px;
+  font-family: serif;
+  font-style: normal;
+  text-align: center;
+  border: none;
+
+}
+
+.heading {
+  text-align: center;
+  margin-bottom: 20px;
+  font-size: 35px;
+  font-family: serif;
+  font-style: normal;
+  letter-spacing: 2;
+  color: white;
+}
+
+.btn_field{
+  width: 30%;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  margin-top: 20px;
+  /* border: solid red; */
+  height: 60px;
+  margin-top: 50px;
+  position: relative;
+  left: 450px;
+}
+.input_field
+{
+  width: 40%;
+  height: 50px;
+  border-radius: 20px;
+  padding: 20px;
+  font-size: 18px;
+  font-family: serif;
+  font-style: normal;
+  letter-spacing: 2;
+}
+.btn_child
+{
+  padding: 10px 30px;
+  font-size: 25px;
+  font-family: serif;
+  font-style: normal;
+  letter-spacing: 2;
+  border-radius: 20px;
+  border: none;
+  background-color: green;
+  color: white; 
+}
+.result_field{
+  height: auto;
+  width: 100%;
+  /* border: solid red; */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  padding: 30px;
+}
+.container
+{
+  width: 90%;
+  border: solid white;
+  position: relative;
+  left: 70px;
+  padding: 20px;
+  box-shadow: 0px 0px 2.5px 5px gray;
+  border-radius: 30px;
+  background-color: rgba(128, 128, 128, 0.567);
+}
